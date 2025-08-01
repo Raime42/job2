@@ -1,0 +1,131 @@
+<!-- File: index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Principal</title>
+  <link rel="icon" href="favicon.ico">
+  <style>
+    /* ----- Reset básico ----- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ----- Navegación ----- */
+    nav { background: linear-gradient(90deg, #4b6cb7, #182848); padding: 1rem; }
+    nav ul { list-style: none; display: flex; justify-content: center; gap: 2rem; }
+    nav li { }
+    nav a { color: #fff; font-weight: bold; }
+    nav a:hover { opacity: 0.8; }
+
+    /* ----- Contenedor principal ----- */
+    .container { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+
+    /* ----- Footer ----- */
+    footer { background: #182848; color: #fff; text-align: center; padding: 2rem 1rem; }
+    footer p { max-width: 800px; margin: 0 auto; }
+
+    /* ----- Responsive ----- */
+    @media (max-width: 768px) {
+      nav ul { flex-direction: column; gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Nosotros</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <h1>Bienvenido a Nuestra Página</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+  </main>
+
+  <footer>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vehicula urna ac ligula varius, sit amet suscipit neque malesuada.</p>
+    <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
+
+<!-- File: index-carousel.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página con Carrusel</title>
+  <link rel="icon" href="favicon.ico">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+    a { text-decoration: none; color: inherit; }
+
+    nav { background: linear-gradient(90deg, #4b6cb7, #182848); padding: 1rem; }
+    nav ul { list-style: none; display: flex; justify-content: center; gap: 2rem; }
+    nav a { color: #fff; font-weight: bold; }
+
+    .container { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; }
+
+    /* ----- Carrusel ----- */
+    .carousel {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .carousel img {
+      flex: 0 0 100%;
+      max-width: 100%;
+      height: auto;
+      scroll-snap-align: center;
+      border-radius: 10px;
+    }
+
+    footer { background: #182848; color: #fff; text-align: center; padding: 2rem 1rem; }
+    footer p { max-width: 800px; margin: 0 auto; }
+
+    @media (max-width: 768px) {
+      nav ul { flex-direction: column; gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Nosotros</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <!-- Carrusel de fotos -->
+    <div class="carousel">
+      <!-- Coloca aquí tus imágenes -->
+      <img src="ruta/a/tu-imagen1.jpg" alt="Descripción imagen 1">
+      <img src="ruta/a/tu-imagen2.jpg" alt="Descripción imagen 2">
+      <img src="ruta/a/tu-imagen3.jpg" alt="Descripción imagen 3">
+      <!-- Agrega más <img> según necesites -->
+    </div>
+
+    <h1>Contenido Posterior al Carrusel</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  </main>
+
+  <footer>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vehicula urna ac ligula varius, sit amet suscipit neque malesuada.</p>
+    <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
